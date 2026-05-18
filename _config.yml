@@ -1,0 +1,9 @@
+title: Shotbox
+description: Turn your iPhone screenshots into an actionable inbox.
+theme: jekyll-theme-cayman
+markdown: kramdown
+url: https://alexiedemo.github.io
+baseurl: /shotbox-app
+permalink: /:basename
+exclude:
+  - README.md
