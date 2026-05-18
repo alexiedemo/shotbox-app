@@ -30,7 +30,7 @@ iOS Settings → tap your name → Subscriptions → Shotbox Pro → Cancel. You
 
 ## Privacy
 
-Shotbox runs OCR entirely on your iPhone using Apple's Vision framework. We don't have a server, don't ship an analytics SDK, and don't collect any data about you or your screenshots. See our [Privacy Policy](https://gist.github.com/alexiedemo/af50d7cc8c319d9e3697b80b56b59075) for the full statement.
+Shotbox runs OCR entirely on your iPhone using Apple's Vision framework. We don't have a server, don't ship an analytics SDK, and don't collect any data about you or your screenshots. See our [Privacy Policy](https://alexiedemo.github.io/shotbox-app/privacy) for the full statement.
 
 ## Contact
 
@@ -44,3 +44,7 @@ We aim to respond within 48 hours.
 ## Known issues
 
 - Screenshots taken on iPhone 17 Pro Max display at 1290 × 2796 in the App Store listing even though the device captures at 1320 × 2868. This is an Apple App Store screenshot validation limitation as of May 2026.
+
+---
+
+[← Back to Shotbox](/) · [Privacy](privacy) · [Terms](terms) · [Support](support)
